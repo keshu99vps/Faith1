@@ -47,11 +47,11 @@ def keep_alive():
 # --- End Flask Keep Alive ---
 
 # --- Configuration FROM .env FILE ---
-TOKEN = ('8675906139:AAEbCgSaIPb1FWqClFyHoKxeiNgw0hCXRxU')
-_owner_env = os.getenv('OWNER_ID') or os.getenv('ADMIN_ID') or '8838838354'
+TOKEN = ('7585471401:AAGQdmyrtZGmqSX5knhABNWBV2GTh8e1PLM')
+_owner_env = os.getenv('OWNER_ID') or os.getenv('ADMIN_ID') or '2133927823'
 OWNER_ID = int(_owner_env)
 ADMIN_ID = int(os.getenv('ADMIN_ID') or OWNER_ID)
-YOUR_USERNAME = os.getenv('YOUR_USERNAME','W0LFG0NE')
+YOUR_USERNAME = os.getenv('YOUR_USERNAME','@absolutefaithism')
 UPDATE_CHANNEL = os.getenv('UPDATE_CHANNEL', 'WOLFTHINKS')
 
 # Limits from .env or defaults
